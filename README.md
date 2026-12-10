@@ -8,3 +8,5 @@ Open `index.html` in a browser. The link uses `target="_self"`; a kiosk app that
 <a href="https://discord.com/login" target="_self">Go to Discord</a>
 <a href="https://mythfall.com/" target="_self">Go to Mythfall</a>
 <a href="https://youtube.com" target="_self">Go to Youtube</a>
+<a href="https://alpha.spiritworld.io" target="_self">Go to Spiritworld</a>
+<a href="https://florr.io" target="_self">Go to Florr.io</a>
